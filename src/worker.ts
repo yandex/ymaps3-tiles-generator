@@ -24,7 +24,7 @@ export interface WorkerData {
 
 let generate: (configuration: Configuration) => Promise<void>;
 
-async function init({tileSize, backgroundColor, destination, image}:  WorkerData) {
+async function init({tileSize, backgroundColor, destination, image}: WorkerData) {
     if (generate) return;
 
     const maxZoomImage = await Jimp.create(image.width, image.height);
