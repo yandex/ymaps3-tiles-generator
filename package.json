@@ -22,7 +22,7 @@
         "@types/jsdom": "21.1.1",
         "@typescript-eslint/eslint-plugin": "6.0.0",
         "@typescript-eslint/parser": "6.0.0",
-        "@yandex/ymaps3-cli": "^0.0.9",
+        "@yandex/ymaps3-cli": "^0.0.25",
         "cross-fetch": "4.0.0",
         "dotenv": "16.3.1",
         "eslint": "8.44.0",
