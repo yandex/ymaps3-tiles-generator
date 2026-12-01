@@ -1,5 +1,5 @@
 import Jimp from 'jimp';
-import {getMaxZoomImage, getParams, getTilesRange} from './tilegen';
+import {getMaxZoomImage, getParams, getTilesRange} from './index';
 
 describe('Tilegen utility', () => {
     const tileSize = 256;

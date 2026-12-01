@@ -7,14 +7,14 @@ This tool will help you in splitting a large image into smaller tiles for use on
 
 Your image will be scaled automatically for each level of zoom (scheme is presented below). At maximum zoom level, the image will show pixel-to-pixel detail. If you would like to see the image at a higher level of zoom, you can use the `maxZoom` option to enlarge it. Additionally, you can choose to restrict the minimum zoom level for tile generation by setting the `minZoom` option.
 
-![tiling scheme](https://github.com/ymaps/ymaps3-tiles-generator/blob/main/tiling_scheme.png?raw=true)
+![tiling scheme](tiling_scheme.png)
 
 By default, we do not center the image and do not generate empty tiles. If you need it, specify the `shouldCenter` and `withEmptyTiles` options respectively.
 
-The utility also generates a `params.json` file with presets for correct display of your image on a map. You can see an [example](https://github.com/ymaps/ymaps3-tiles-generator/blob/main/example/vanilla.html) of using this utility with [@yandex/ymaps3-cartesian-projection](https://www.npmjs.com/package/@yandex/ymaps3-cartesian-projection) package.
+The utility also generates a `params.json` file with presets for correct display of your image on a map. You can see an [example](example/vanilla.html) of using this utility with [@yandex/ymaps3-cartesian-projection](https://www.npmjs.com/package/@yandex/ymaps3-cartesian-projection) package.
 
 **_NOTE:_**
-For more information on how to run the examples locally, please see the [CONTRIBUTING.md](https://github.com/ymaps/ymaps3-tiles-generator/blob/main/CONTRIBUTING.md#examples)
+For more information on how to run the examples locally, please see the [CONTRIBUTING.md](CONTRIBUTING.md#examples)
 
 ## Install
 
@@ -59,7 +59,7 @@ Options:
   -v, --version                        Show version number             [boolean]
   -h, --help                           Show help                       [boolean]
 
-License: Apache-2
+License: Apache-2.0
 ```
 
 Or you can also use it in code:

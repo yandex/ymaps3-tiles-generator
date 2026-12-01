@@ -69,5 +69,5 @@ export const argv = yargs
     .alias('version', 'v')
     .help('help')
     .alias('help', 'h')
-    .epilogue('License: Apache-2')
+    .epilogue('License: Apache-2.0')
     .parseSync();

@@ -1,9 +1,9 @@
 #! /usr/bin/env node
 
 import * as tilegen from './tilegen';
-import {argv} from './argv';
 
 if (require.main === module) {
+    const {argv}: typeof import('./argv') = require('./argv');
     const options: tilegen.GenerationOptions = {
         zoomRange: {},
         backgroundColor: argv.backgroundColor,

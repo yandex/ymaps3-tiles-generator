@@ -1,17 +1,10 @@
-<!-- BUGS: Please use this template -->
-<!-- QUESTIONS: This is not a general support forum! Ask Qs at http://stackoverflow.com/questions/tagged/ymaps3-tiles-generator -->
+**Package version:**
 
-**@yandex/ymaps3-tiles-generator Version:** xxxxx
+**Node.js version:**
 
-**Browser:** <!-- Chrome/IE/Safary/FF -->
-**OS:** <!-- Windows/Mac/Linux -->
-**Is React App:** <!-- True/False -->
+**OS:**
 
-**Code**
-
-```js
-// A *self-contained* demonstration of the problem follows...
-```
+**Command or code to reproduce:**
 
 **Expected behavior:**
 
