@@ -1,5 +1,5 @@
 {
-    "version": "0.0.2",
+    "version": "0.0.3",
     "name": "@yandex/ymaps3-tiles-generator",
     "description": "Yandex Maps JS API 3.0 Tile generator CLI utility",
     "types": "./dist/index.d.ts",
