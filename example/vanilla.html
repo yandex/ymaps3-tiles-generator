@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Vanila example @yandex/ymaps3-tiles-generator</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+        <script src="https://api-maps.yandex.ru/v3/?apikey=%APIKEY%&lang=en_US"></script>
+        <script src="common.js"></script>
+        <script>
+            let map = null;
+
+            main();
+            async function main() {
+                const params = await fetch('./tiles/params.json').then((data) => data.json());
+                await ymaps3.ready;
+
+                const {YMap, YMapTileDataSource, YMapLayer, YMapControls} = ymaps3;
+
+                const {YMapZoomControl} = await ymaps3.import('@yandex/ymaps3-controls@0.0.1');
+                const {Cartesian} = await ymaps3.import('@yandex/ymaps3-cartesian-projection');
+
+                const entitesProps = getEntitiesProps(Cartesian, params);
+                map = new YMap(document.getElementById('app'), entitesProps.map);
+
+                map.addChild(new YMapTileDataSource(entitesProps.tileDataSource));
+                map.addChild(new YMapLayer(entitesProps.layer));
+
+                map.addChild(new YMapControls({position: 'right'}).addChild(new YMapZoomControl({})));
+            }
+        </script>
+
+        <link rel="stylesheet" href="common.css" />
+    </head>
+    <body>
+        <div id="app"></div>
+    </body>
+</html>
